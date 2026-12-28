@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# 上线后请将下方域名替换为你的实际站点域名
+Sitemap: https://tonyyty2012-dotcom.github.io/ai-guide-site/sitemap.xml
