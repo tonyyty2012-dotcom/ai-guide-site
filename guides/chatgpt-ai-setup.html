@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2026 新手用上 ChatGPT / Claude / Gemini 完整指南与掉线排查 | AI 出海工具指南</title>
+  <meta name="description" content="零基础从 0 上手 ChatGPT、Claude 与 Gemini 的完整流程：前置网络准备、账号注册要点，以及遇到打不开、频繁验证或掉线时的 3 步排查方法。" />
+  <meta name="keywords" content="ChatGPT教程,Claude打不开,Gemini使用,AI掉线排查,101Proxy,V6Umb8HF" />
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+  <div class="disclaimer-bar">
+    本站为独立用户整理的新手工具与网络配置指南，非官方网站；文中包含推荐链接，按需选用即可。
+  </div>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-icon">AI</span>
+        <span>AI 出海工具指南</span>
+      </a>
+      <nav class="nav-links" aria-label="主导航">
+        <a href="../index.html#quick-start">快速上手</a>
+        <a href="../index.html#pricing">套餐对比</a>
+        <a href="../index.html#guides">深度教程</a>
+        <a href="../index.html#faq">常见问题</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="theme-toggle" type="button" data-theme-toggle aria-label="切换到深色模式">🌙</button>
+        <a class="btn btn-primary btn-sm" href="https://101vi.com/?code=V6Umb8HF" data-aff-link target="_blank" rel="noopener noreferrer">前往 101Proxy</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="article-wrap">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="面包屑">
+        <a href="../index.html">首页</a>
+        <span>/</span>
+        <a href="../index.html#guides">深度教程</a>
+        <span>/</span>
+        <span>ChatGPT / Claude / Gemini 上手与排查</span>
+      </nav>
+
+      <div class="article-layout">
+        <article class="article-content">
+          <div class="article-meta">
+            <span>分类：AI 入门</span>
+            <span>阅读约 4 分钟</span>
+            <span>更新于 2026</span>
+          </div>
+          <h1>2026 新手用上 ChatGPT / Claude / Gemini 完整指南与掉线排查</h1>
+          <p class="article-lead">
+            很多人第一次接触 ChatGPT、Claude 或 Gemini，都会卡在“页面转圈打不开”“提示不支持当前地区”或“用着用着突然掉线”。这篇笔记把从 0 开始跑通的流程整理成 3 个阶段，并附带常见的排查清单。
+          </p>
+
+          <h2>一、前置准备：稳定、省心的网络环境</h2>
+          <p>
+            使用海外 AI 工具前，需要先准备一条支持访问目标地区的网络线路。对于只想省心用 AI、不想花时间研究复杂订阅规则的新手，可以优先看以下几个指标：
+          </p>
+          <ul>
+            <li><strong>专线与稳定性</strong>：相比免费节点或廉价共享节点，运营商直签 IPLC 专线在长对话、代码补全时的连接波动更小。</li>
+            <li><strong>流量与设备数</strong>：经常查资料或同时用手机+电脑，建议选不限流量、支持多设备同时在线的方案。</li>
+            <li><strong>客户端门槛</strong>：新手优先选支持一键导入或直接账号密码登录的客户端，避免卡在配置文件报错。</li>
+          </ul>
+
+          <div class="cta-box">
+            <h3>本教程使用的网络准备参考（101Proxy）</h3>
+            <p>
+              我日常配合 AI 使用的是 101Proxy：运营商直签 IPLC 专线、不限流量、最多支持 5 台设备、支付宝/微信直接付款。月付 ¥12 / 季付 ¥27 / 年付 ¥108（年付折合 ¥9/月），iOS 用 Orbit X 一键导入，电脑安卓用 OneVPN 邮箱登录即可。
+            </p>
+            <div class="cta-box-actions">
+              <a class="btn btn-primary btn-sm" href="https://101vi.com/?code=V6Umb8HF" data-aff-link target="_blank" rel="noopener noreferrer">前往查看套餐与注册</a>
+              <button class="btn btn-secondary btn-sm" type="button" data-copy-code>复制邀请码 V6Umb8HF</button>
+            </div>
+          </div>
+
+          <h2>二、注册与首次使用 AI 工具的要点</h2>
+          <ol class="step-list">
+            <li>
+              <strong>先连接合适地区的节点</strong><br />
+              打开客户端后，建议选择常见支持 AI 服务的地区（例如新加坡、日本、美国等），连接成功后再打开浏览器或 App。
+            </li>
+            <li>
+              <strong>使用干净的海外邮箱注册</strong><br />
+              推荐用 Gmail、Outlook 或 Apple 账号注册/登录，尽量避开临时一次性邮箱，方便以后找回账号和接收安全验证。
+            </li>
+            <li>
+              <strong>优先使用固定节点，减少频繁乱跳</strong><br />
+              AI 平台对“短时间内跨国家切换 IP”比较敏感，容易触发额外人机验证或风控。找到一个顺畅的地区后，日常尽量固定使用。
+            </li>
+            <li>
+              <strong>手机端用户提前准备对应商店账号</strong><br />
+              iPhone 下载官方 ChatGPT / Claude / Orbit X App 需要切换到外区 App Store，具体免费注册方法可以参考<a href="us-apple-id.html">《美区 Apple ID 免费注册教程》</a>。
+            </li>
+          </ol>
+
+          <h2>三、遇到“无法访问 / 掉线 / 回答变慢”？按这 3 步排查</h2>
+
+          <h3>排查 1：先确认浏览器缓存与无痕模式</h3>
+          <p>
+            很多时候并非线路故障，而是你之前在不支持的地区打开过网页，浏览器 Cookie 记住了旧状态。
+            建议先<strong>打开浏览器的无痕/隐私窗口</strong>重新访问 <code>chatgpt.com</code> 或 <code>claude.ai</code>；如果无痕窗口正常，清除该站点的 Cookie 和缓存即可恢复。
+          </p>
+
+          <h3>排查 2：切换地区节点并重启客户端</h3>
+          <p>
+            如果提示“Access denied”“地区暂不支持”或反复弹出人机验证，说明当前节点刚好受到较严限制：
+          </p>
+          <ul>
+            <li>在客户端里切换到另一个支持地区（如从美国切到新加坡或日本）；</li>
+            <li>切完后完全关闭浏览器标签页再重新打开，避免复用旧连接；</li>
+            <li>如果同时开着其他代理软件、广告拦截或浏览器 VPN 插件，务必全部关掉以免冲突。</li>
+          </ul>
+
+          <h3>排查 3：检查系统时间与设备数限制</h3>
+          <ul>
+            <li>确保手机/电脑的系统时间设置为<strong>自动同步</strong>，时间偏差过大会导致 HTTPS 握手或登录令牌失效。</li>
+            <li>检查是否超过账号允许的设备上限（101Proxy 最多支持 <strong>5 台设备</strong>同时使用），如果多处登录了，先退出暂时不用的设备。</li>
+          </ul>
+
+          <div class="callout callout-warn">
+            <div class="callout-title">实用小提醒：理性看待账号安全</div>
+            <p>
+              无论使用哪种网络工具，都不要把自己的 AI 账号密码随意共享给陌生人，也不要在公开平台晒出带有订阅链接或 API Key 的截图。日常固定 1–2 个常用节点，能明显减少异常验证概率。
+            </p>
+          </div>
+
+          <div class="cta-box">
+            <h3>还没准备好网络环境？</h3>
+            <p>
+              先点进去看看价格和说明（使用推荐码 <strong data-invite-code>V6Umb8HF</strong>），确认适合自己后再从月付或季付开始体验。
+            </p>
+            <div class="cta-box-actions">
+              <a class="btn btn-primary" href="https://101vi.com/?code=V6Umb8HF" data-aff-link target="_blank" rel="noopener noreferrer">前往 101Proxy 注册</a>
+              <button class="btn btn-secondary" type="button" data-copy-code>复制邀请码 V6Umb8HF</button>
+            </div>
+          </div>
+
+          <div class="related-section">
+            <h2>相关教程推荐</h2>
+            <div class="guide-grid" style="grid-template-columns: repeat(2, minmax(0, 1fr));">
+              <a class="guide-card" href="us-apple-id.html">
+                <span class="guide-tag">iOS 必备</span>
+                <h3>2026 美区 Apple ID 免费注册与下载教程</h3>
+                <p>自己注册干净的美区 ID，安全下载 Orbit X 与 ChatGPT App。</p>
+                <span class="guide-more">查看教程 →</span>
+              </a>
+              <a class="guide-card" href="device-setup.html">
+                <span class="guide-tag">全端配置</span>
+                <h3>全平台客户端配置与选套餐避坑</h3>
+                <p>覆盖 iOS / Windows / macOS / Android 的安装登录步骤。</p>
+                <span class="guide-more">查看教程 →</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <aside class="article-sidebar">
+          <div class="sidebar-card">
+            <h3>推荐网络方案</h3>
+            <p>101Proxy · IPLC 专线 · 不限流量 · 支持微信/支付宝，年付折合 ¥9/月。</p>
+            <p style="margin-bottom: 10px;">
+              邀请码：<code data-invite-code>V6Umb8HF</code>
+            </p>
+            <div style="display: flex; flex-direction: column; gap: 8px;">
+              <a class="btn btn-primary btn-sm w-full" href="https://101vi.com/?code=V6Umb8HF" data-aff-link target="_blank" rel="noopener noreferrer">前往注册页</a>
+              <button class="btn btn-secondary btn-sm w-full" type="button" data-copy-code>一键复制邀请码</button>
+            </div>
+          </div>
+
+          <div class="sidebar-card">
+            <h3>更多教程目录</h3>
+            <ul class="sidebar-links">
+              <li><a href="../index.html">← 返回指南首页</a></li>
+              <li><a href="chatgpt-ai-setup.html"><strong>ChatGPT / Claude 上手排查</strong></a></li>
+              <li><a href="us-apple-id.html">美区 Apple ID 免费注册</a></li>
+              <li><a href="device-setup.html">全平台客户端配置教程</a></li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <div class="brand">
+            <span class="brand-icon">AI</span>
+            <span>AI 出海工具指南</span>
+          </div>
+          <p>独立用户维护的新手 AI 工具与国际网络使用教程站点，非 101Proxy 官方网站。请遵守所在地区法律法规合理使用网络工具。</p>
+        </div>
+        <div class="footer-links">
+          <a href="../index.html">首页</a>
+          <a href="us-apple-id.html">美区 Apple ID</a>
+          <a href="device-setup.html">全端配置</a>
+          <a href="../index.html#pricing">套餐对比</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 AI 出海工具指南 · 独立教程站</span>
+        <span>推荐邀请码：<strong data-invite-code>V6Umb8HF</strong></span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="mobile-sticky-bar" aria-label="快捷入口">
+    <div class="mobile-sticky-info">
+      <span class="mobile-sticky-label">推荐邀请码</span>
+      <span class="mobile-sticky-code" data-invite-code>V6Umb8HF</span>
+    </div>
+    <div class="mobile-sticky-btns">
+      <button class="btn btn-secondary btn-sm" type="button" data-copy-code>复制</button>
+      <a class="btn btn-primary btn-sm" href="https://101vi.com/?code=V6Umb8HF" data-aff-link target="_blank" rel="noopener noreferrer">去注册</a>
+    </div>
+  </div>
+
+  <script src="../config.js"></script>
+  <script src="../app.js"></script>
+</body>
+</html>
